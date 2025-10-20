@@ -28,6 +28,7 @@ tool_specific:
                 - --specs=nosys.specs
                 - -Wl,-check-sections
                 - -Wl,-fatal-warnings
+                - -Wl,--no-warn-rwx-segment
                 - -Wl,--gc-sections
                 - -Wl,--no-wchar-size-warning
                 - -Wl,--print-memory-usage
